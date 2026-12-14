@@ -10,6 +10,7 @@ satellite images to LLM agents that answer business questions from data.
 |---|---|---|
 | 📊 [**AI Sales Analyst Agent**](https://github.com/RedoanDEV/ai-sales-analyst-agent) | A Claude agent that answers business questions in plain English: it writes safe SQL, draws charts and summarises results | Claude API · tool use · Streamlit · SQLite |
 | 🤟 [**Word-Level Sign Language Recognition**](https://github.com/RedoanDEV/capstone-asl-report) | Capstone: 7 models on 1,000 ASL signs; best is Video Swin-T at 66.8% top-1 / 88.9% top-5 · [Live app](https://aslr-system.streamlit.app/) | PyTorch · MediaPipe · Streamlit · Hugging Face |
+| 🔐 **Private PKI & Secure Communication** | Cybersecurity project (CSE487): a two-tier certificate authority for a fictional diagnostic lab, with HTTPS (TLS 1.3), mutual-TLS branch uploads, digitally signed PDF reports that verify as GENUINE or MODIFIED, OCSP revocation, expiry alerts and 31 automated tests | Docker · OpenSSL · nginx · Python · Flask |
 | 🛰️ **Reliable Land-Cover Classification** | Leakage-free benchmark on Sentinel-2. Band dropout lifts missing-band accuracy from 74% to 97%, with a 1.2 MB int8 model and a new Bangladesh test set | PyTorch · Google Earth Engine · Kaggle |
 
 ### 📄 Publication
